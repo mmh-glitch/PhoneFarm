@@ -1,0 +1,74 @@
+{
+  "url": "https://SAMSUNG-SAM.COM",
+  "results": [
+    {
+      "index": 0,
+      "id": "3eb13b90-4668-4257-bdd6-40fb06671ad1",
+      "device": "emulator-5554",
+      "locale": "tr_TR",
+      "timezone": "Europe/Istanbul",
+      "form": {
+        "name": "فیلد پیدا نشد",
+        "dob": "فیلد پیدا نشد",
+        "gender": "گزینه پیدا نشد"
+      },
+      "search": [
+        {
+          "term": "خريد بليط هواپيما",
+          "found_box": false,
+          "typed": false,
+          "nodes_after": 0,
+          "shot": null,
+          "method": "cdp",
+          "error": "browserType.connectOverCDP: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - <ws preparing> retrieving websocket url from http://127.0.0.1:9419\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "a65ed389-b74d-4fb1-b2e7-06298fadc1a6",
+      "device": "emulator-5554",
+      "locale": "ja_JP",
+      "timezone": "Asia/Tokyo",
+      "form": {
+        "name": "فیلد پیدا نشد",
+        "dob": "فیلد پیدا نشد",
+        "gender": "گزینه پیدا نشد"
+      },
+      "search": [
+        {
+          "term": "خريد بليط هواپيما",
+          "found_box": false,
+          "typed": false,
+          "nodes_after": 0,
+          "shot": null,
+          "method": "cdp",
+          "error": "browserType.connectOverCDP: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - <ws preparing> retrieving websocket url from http://127.0.0.1:9419\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "a0ee89ae-d453-4d32-8b0d-bb418d5288f1",
+      "device": "emulator-5554",
+      "locale": "pt_BR",
+      "timezone": "America/Manaus",
+      "form": {
+        "name": "فیلد پیدا نشد",
+        "dob": "فیلد پیدا نشد",
+        "gender": "گزینه پیدا نشد"
+      },
+      "search": [
+        {
+          "term": "خريد بليط هواپيما",
+          "found_box": false,
+          "typed": false,
+          "nodes_after": 0,
+          "shot": null,
+          "method": "cdp",
+          "error": "browserType.connectOverCDP: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - <ws preparing> retrieving websocket url from http://127.0.0.1:9419\u001b[22m\n"
+        }
+      ]
+    }
+  ]
+}

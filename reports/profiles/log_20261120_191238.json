@@ -1,0 +1,44 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Battery",
+  "results": [
+    {
+      "index": 0,
+      "id": "3eb13b90-4668-4257-bdd6-40fb06671ad1",
+      "device": "emulator-5554",
+      "locale": "tr_TR",
+      "timezone": "Europe/Istanbul",
+      "form": {},
+      "scroll": {
+        "steps": [
+          {
+            "step": 1,
+            "nodes": 177,
+            "scrolled": true,
+            "content_changed": true,
+            "lazy_loaded": false,
+            "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_scroll01.png"
+          },
+          {
+            "step": 2,
+            "nodes": 177,
+            "scrolled": false,
+            "content_changed": false,
+            "lazy_loaded": false,
+            "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_scroll02.png"
+          }
+        ],
+        "new_content_steps": 1,
+        "reached_end": true
+      },
+      "search": [
+        {
+          "term": "battery",
+          "found_box": true,
+          "typed": true,
+          "nodes_after": 56,
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_search_battery.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6450 @@
+[
+  {
+    "id": "5a789b32-a572-4c6a-98d6-2944d573e7bb",
+    "full_name": "سجاد سعیدی",
+    "gender": "male",
+    "birth_date": "1988-09-22",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "code": "SM-S938B",
+      "width": 1080,
+      "height": 2340,
+      "density": 450
+    }
+  },
+  {
+    "id": "6f00e7c4-34fd-42f6-8505-67c2975cef7a",
+    "full_name": "علی پورمحمدی",
+    "gender": "male",
+    "birth_date": "1996-05-09",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 9",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "053d82cb-e0b8-4bcb-adba-fed0b600860c",
+    "full_name": "سحر ملکی",
+    "gender": "female",
+    "birth_date": "1985-06-19",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 11T",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "de384261-6a01-477b-8873-67376ce4048f",
+    "full_name": "احسان عباسی",
+    "gender": "male",
+    "birth_date": "1998-03-09",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S24 FE",
+      "code": "SM-S721B",
+      "width": 1080,
+      "height": 2340,
+      "density": 390
+    }
+  },
+  {
+    "id": "71d02f51-7b67-4fa6-84f3-25515366ece2",
+    "full_name": "شاهین فرهادی",
+    "gender": "male",
+    "birth_date": "1983-05-26",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A51",
+      "code": "SM-A515F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "7440cabe-e0ed-4a62-97d6-af8ff423f8be",
+    "full_name": "احسان ایزدی",
+    "gender": "male",
+    "birth_date": "1987-04-14",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A31",
+      "code": "SM-A315F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "cab39a07-9284-4dae-afe9-87c18fdf6614",
+    "full_name": "آیدا دهقان",
+    "gender": "female",
+    "birth_date": "2005-01-26",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 480
+    }
+  },
+  {
+    "id": "0f7815f2-af3e-4dd9-9b25-28692bd8af21",
+    "full_name": "امیرعلی بهرامی",
+    "gender": "male",
+    "birth_date": "1987-08-01",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 12S",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "ee8b9e7c-4a81-4857-905c-bc52d65f45b6",
+    "full_name": "شیدا قنبری",
+    "gender": "female",
+    "birth_date": "2003-04-07",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip4",
+      "code": "SM-F721B",
+      "width": 1080,
+      "height": 2640,
+      "density": 420
+    }
+  },
+  {
+    "id": "18b0f10e-0eab-4949-83f3-3851f72699ec",
+    "full_name": "پریسا یوسفی",
+    "gender": "female",
+    "birth_date": "1986-06-28",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A33 5G",
+      "code": "SM-A336B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "b6d6e11f-a79b-4a2e-a02f-b0079b751151",
+    "full_name": "علی فرهادی",
+    "gender": "male",
+    "birth_date": "1980-07-08",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 12 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "5fc816f4-afbc-41c4-9e93-a2fbe0df084e",
+    "full_name": "میلاد نجفی",
+    "gender": "male",
+    "birth_date": "2002-04-06",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M53 5G",
+      "code": "SM-M536B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "ba24f8b8-4a20-4268-949e-cc0ab1ff38d8",
+    "full_name": "روژین طاهری",
+    "gender": "female",
+    "birth_date": "1990-12-25",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "music"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold5",
+      "code": "SM-F946B",
+      "width": 1812,
+      "height": 2176,
+      "density": 420
+    }
+  },
+  {
+    "id": "85c80ede-202c-415a-898d-b8601e47caa6",
+    "full_name": "نیما کاشانی",
+    "gender": "male",
+    "birth_date": "1993-09-09",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S21 FE",
+      "code": "SM-G990B",
+      "width": 1080,
+      "height": 2340,
+      "density": 411
+    }
+  },
+  {
+    "id": "38356e48-a99f-4266-abc5-b3b3c6cf381a",
+    "full_name": "آتنا قنبری",
+    "gender": "female",
+    "birth_date": "2004-06-01",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A32",
+      "code": "SM-A325F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "237f0de0-5093-4ba9-b55e-e054438973ec",
+    "full_name": "بهزاد دهقان",
+    "gender": "male",
+    "birth_date": "1976-04-10",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A20",
+      "code": "SM-A205F",
+      "width": 720,
+      "height": 1560,
+      "density": 280
+    }
+  },
+  {
+    "id": "269de5d1-dcb3-4d7d-8234-efddaddc5401",
+    "full_name": "بهزاد کیانی",
+    "gender": "male",
+    "birth_date": "1976-09-14",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A23",
+      "code": "SM-A235F",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "2885f868-301a-4d12-8feb-ec7094a0df05",
+    "full_name": "کیمیا کاظمی",
+    "gender": "female",
+    "birth_date": "2000-03-11",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 12",
+      "code": "",
+      "width": 1080,
+      "height": 2460,
+      "density": 400
+    }
+  },
+  {
+    "id": "bb235be2-8bf6-437b-9f6f-6b2c4c8da302",
+    "full_name": "ریحانه مهدوی",
+    "gender": "female",
+    "birth_date": "1975-03-29",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S21+",
+      "code": "SM-G996B",
+      "width": 1080,
+      "height": 2400,
+      "density": 394
+    }
+  },
+  {
+    "id": "0b6dba44-9297-461b-8e84-94fb951765da",
+    "full_name": "نازنین عزیزی",
+    "gender": "female",
+    "birth_date": "1979-07-09",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M52 5G",
+      "code": "SM-M526B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "4b983f0b-4afc-49d6-a61f-1bf92986a329",
+    "full_name": "روژین دهقان",
+    "gender": "female",
+    "birth_date": "1998-03-04",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M51",
+      "code": "SM-M515F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "e6f1cf5f-c5ba-4cf1-8fe7-a42a5b0c691d",
+    "full_name": "پگاه هاشمی",
+    "gender": "female",
+    "birth_date": "1992-06-07",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M14 5G",
+      "code": "SM-M146B",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "5e35055f-1048-4dfa-9fe2-fe3ed7879ce4",
+    "full_name": "احسان محمدی",
+    "gender": "male",
+    "birth_date": "1983-01-21",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X5",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "59095c12-1e17-4082-a5c5-8c0b4d2ecb65",
+    "full_name": "آزاده دهقان",
+    "gender": "female",
+    "birth_date": "1981-12-01",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S21",
+      "code": "SM-G991B",
+      "width": 1080,
+      "height": 2400,
+      "density": 421
+    }
+  },
+  {
+    "id": "6ebea6fb-5333-4524-ab18-6e1639de46d0",
+    "full_name": "مژگان صادقی",
+    "gender": "female",
+    "birth_date": "1999-12-03",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A15",
+      "code": "SM-A155F",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "c984e3cd-c242-4fce-993a-5937eb74268f",
+    "full_name": "مینا نعمتی",
+    "gender": "female",
+    "birth_date": "2004-06-22",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15 Ultra",
+      "code": "",
+      "width": 1080,
+      "height": 2670,
+      "density": 480
+    }
+  },
+  {
+    "id": "1e2b2935-d5ec-46d3-9437-9b7444835595",
+    "full_name": "آیدا سعیدی",
+    "gender": "female",
+    "birth_date": "1992-02-13",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 10",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "c5bd74d1-8fb1-4a3d-a4ba-1ceff8e55871",
+    "full_name": "یاسمن اسدی",
+    "gender": "female",
+    "birth_date": "1986-10-29",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 11 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "7ea3a365-ec42-496b-8464-352dadde68d0",
+    "full_name": "سعید طاهری",
+    "gender": "male",
+    "birth_date": "2000-10-06",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO C65",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "6a24b2c3-9c99-4583-a4f5-3734943628f7",
+    "full_name": "ماهان باقری",
+    "gender": "male",
+    "birth_date": "2004-01-29",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO M5s",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "ca6e3fc8-358f-47fc-879f-0652048dc233",
+    "full_name": "فرزانه سلطانی",
+    "gender": "female",
+    "birth_date": "1975-07-12",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S23",
+      "code": "SM-S911B",
+      "width": 1080,
+      "height": 2340,
+      "density": 420
+    }
+  },
+  {
+    "id": "4f37fdfb-b49c-4061-abb8-159dac531842",
+    "full_name": "نسترن مرادی",
+    "gender": "female",
+    "birth_date": "2002-12-09",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO C55",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "78845e1f-e913-48da-b188-32d1fd07b7ca",
+    "full_name": "علیرضا زارعی",
+    "gender": "male",
+    "birth_date": "2006-12-06",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S20 Ultra",
+      "code": "SM-G988B",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "32e03cee-7753-41c6-8145-3dbcd625fe97",
+    "full_name": "شبنم باقری",
+    "gender": "female",
+    "birth_date": "1989-04-04",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F3",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "85bed1d2-f975-4c37-8277-61ffda61785e",
+    "full_name": "یاسمن پورمحمدی",
+    "gender": "female",
+    "birth_date": "1992-12-09",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A30s",
+      "code": "SM-A307F",
+      "width": 720,
+      "height": 1560,
+      "density": 280
+    }
+  },
+  {
+    "id": "fac3f30b-9bfe-40c4-aced-dc6f1b3aafec",
+    "full_name": "مژگان نجفی",
+    "gender": "female",
+    "birth_date": "2004-08-18",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S21 Ultra",
+      "code": "SM-G998B",
+      "width": 1080,
+      "height": 2400,
+      "density": 421
+    }
+  },
+  {
+    "id": "c699d5ef-454b-48f8-9c7e-f9e3caaba2c9",
+    "full_name": "علی رشیدی",
+    "gender": "male",
+    "birth_date": "1985-10-21",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO M6",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "08d68e5b-dd8c-4c74-aaa9-27e6cd463d49",
+    "full_name": "نازنین کیانی",
+    "gender": "female",
+    "birth_date": "2005-06-08",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S22+",
+      "code": "SM-S906B",
+      "width": 1080,
+      "height": 2340,
+      "density": 390
+    }
+  },
+  {
+    "id": "2f85b878-c059-4851-8dbb-8889b167344f",
+    "full_name": "لیلا نوری",
+    "gender": "female",
+    "birth_date": "1981-03-30",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 10",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 440
+    }
+  },
+  {
+    "id": "6823c7a5-bf45-4b3d-ae2e-514d77342c58",
+    "full_name": "یاسین قنبری",
+    "gender": "male",
+    "birth_date": "2002-12-08",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 9 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "d805d62d-9604-4f34-9a5f-ea38183b60e5",
+    "full_name": "پیمان قاسمی",
+    "gender": "male",
+    "birth_date": "1997-10-18",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "football"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A05",
+      "code": "SM-A055F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "330e3777-6ee1-4d26-a9d4-87cf6c3f40a1",
+    "full_name": "شبنم علیزاده",
+    "gender": "female",
+    "birth_date": "1976-04-05",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "ai"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S23 FE",
+      "code": "SM-S711B",
+      "width": 1080,
+      "height": 2340,
+      "density": 390
+    }
+  },
+  {
+    "id": "358ce418-b47d-4864-9cfa-1862db2dcfad",
+    "full_name": "مجتبی کاظمی",
+    "gender": "male",
+    "birth_date": "2004-09-05",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A21s",
+      "code": "SM-A217F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "a41f7aab-341d-457a-ac10-2d7a1d7a466a",
+    "full_name": "رها کیانی",
+    "gender": "female",
+    "birth_date": "2002-03-18",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 12",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "cb17c73f-1b82-4ef2-a350-86b5fc15b536",
+    "full_name": "سمیرا رستمی",
+    "gender": "female",
+    "birth_date": "1976-05-14",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO C75",
+      "code": "",
+      "width": 720,
+      "height": 1640,
+      "density": 270
+    }
+  },
+  {
+    "id": "86806efb-cbe4-480e-9371-a2738bcd0aac",
+    "full_name": "صادق کاظمی",
+    "gender": "male",
+    "birth_date": "1991-02-07",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Note20",
+      "code": "SM-N980F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "dc483871-88e6-423d-ab0d-86d417840d5e",
+    "full_name": "ژاله جعفری",
+    "gender": "female",
+    "birth_date": "1992-04-29",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S22",
+      "code": "SM-S901B",
+      "width": 1080,
+      "height": 2340,
+      "density": 420
+    }
+  },
+  {
+    "id": "dc76b81c-839b-4d57-bd09-dbf26668ed40",
+    "full_name": "زهرا حسینی",
+    "gender": "female",
+    "birth_date": "1978-03-11",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A35 5G",
+      "code": "SM-A356B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "969fa237-1d1c-41e3-84cf-435730484c9f",
+    "full_name": "آیدا حسینی",
+    "gender": "female",
+    "birth_date": "1996-12-07",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "travel",
+        "keyword": "camping"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14T",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "6e84840c-c459-418e-846e-48af505a3117",
+    "full_name": "بهار امینی",
+    "gender": "female",
+    "birth_date": "1996-08-28",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 11 Lite",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "9629078f-3780-45fa-8e4b-8b075e55288f",
+    "full_name": "کیان ملکی",
+    "gender": "male",
+    "birth_date": "1998-04-29",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A25",
+      "code": "SM-A256B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "cce719c1-c073-42c3-833e-e1a00d15bba5",
+    "full_name": "صادق اکبری",
+    "gender": "male",
+    "birth_date": "1995-07-07",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A24",
+      "code": "SM-A245F",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "a1819c02-d797-400d-b4e6-a88c37f30b26",
+    "full_name": "احسان مرادی",
+    "gender": "male",
+    "birth_date": "1991-10-15",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15",
+      "code": "",
+      "width": 1080,
+      "height": 2670,
+      "density": 460
+    }
+  },
+  {
+    "id": "dbf18a0f-e6f1-4dc9-ae79-7106f4fc082e",
+    "full_name": "فرزاد کیانی",
+    "gender": "male",
+    "birth_date": "2004-12-02",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14",
+      "code": "",
+      "width": 1080,
+      "height": 2670,
+      "density": 460
+    }
+  },
+  {
+    "id": "a5774f95-9e24-4a6a-8972-54cb01de9900",
+    "full_name": "سینا رضایی",
+    "gender": "male",
+    "birth_date": "1988-01-25",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 14",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "69db8679-03df-4b62-880c-b1623e068813",
+    "full_name": "سینا یوسفی",
+    "gender": "male",
+    "birth_date": "1978-03-14",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F4 GT",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "58260a30-04d9-4248-97a8-8dd677d605e8",
+    "full_name": "نیلوفر کریمی",
+    "gender": "female",
+    "birth_date": "1994-10-15",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X7",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "1d88e652-8cd4-4d02-beb6-de012cfb16e6",
+    "full_name": "سجاد شهابی",
+    "gender": "male",
+    "birth_date": "1998-03-08",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "ae1e66a7-9385-48fc-aceb-11b8983bab28",
+    "full_name": "محمد امینی",
+    "gender": "male",
+    "birth_date": "1979-01-07",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 10C",
+      "code": "",
+      "width": 720,
+      "height": 1650,
+      "density": 270
+    }
+  },
+  {
+    "id": "18da990c-9704-464a-b54b-82d3b6e57418",
+    "full_name": "نیما حسن‌زاده",
+    "gender": "male",
+    "birth_date": "1998-10-31",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO M4 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "71be4d88-0531-43ae-8086-8dcbf0b6459a",
+    "full_name": "سینا علیزاده",
+    "gender": "male",
+    "birth_date": "1982-02-20",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 10A",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "f0b2a517-ba58-447b-b1aa-6f4bc4f27979",
+    "full_name": "ریحانه امینی",
+    "gender": "female",
+    "birth_date": "2003-06-02",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A22",
+      "code": "SM-A225F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "4b62275f-b2f5-4e5c-bd2a-40c8369c8a50",
+    "full_name": "ستایش اسدی",
+    "gender": "female",
+    "birth_date": "2002-11-26",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A12",
+      "code": "SM-A125F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "6504ebea-8957-4a1b-a500-8b6755d23105",
+    "full_name": "الناز تقوی",
+    "gender": "female",
+    "birth_date": "2004-10-25",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "finance",
+        "keyword": "banking"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 9",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "4ce06bdf-3205-4957-9324-e5299f067c31",
+    "full_name": "هومن کیانی",
+    "gender": "male",
+    "birth_date": "1988-08-02",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A71",
+      "code": "SM-A715F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "bce6f38a-4e9f-4834-9ca1-45970f260a37",
+    "full_name": "ماهان ابراهیمی",
+    "gender": "male",
+    "birth_date": "2001-01-14",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A54 5G",
+      "code": "SM-A546B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "632d5714-6de4-4594-8693-16c76bd8e83a",
+    "full_name": "داریوش پورمحمدی",
+    "gender": "male",
+    "birth_date": "1990-02-19",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip5",
+      "code": "SM-F731B",
+      "width": 1080,
+      "height": 2640,
+      "density": 420
+    }
+  },
+  {
+    "id": "790edbc8-64c2-4e6b-9e26-6b747d9357c3",
+    "full_name": "هانیه کیانی",
+    "gender": "female",
+    "birth_date": "2001-03-23",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 12C",
+      "code": "",
+      "width": 720,
+      "height": 1650,
+      "density": 270
+    }
+  },
+  {
+    "id": "99fb2cf8-7515-49ef-9f85-0e0765c57560",
+    "full_name": "ماهان پورمحمدی",
+    "gender": "male",
+    "birth_date": "1983-07-02",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M54 5G",
+      "code": "SM-M546B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "a0995504-75ff-41f6-a693-03f4a8ac3b26",
+    "full_name": "پرستو منصوری",
+    "gender": "female",
+    "birth_date": "1979-06-02",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A30",
+      "code": "SM-A305F",
+      "width": 1080,
+      "height": 2340,
+      "density": 420
+    }
+  },
+  {
+    "id": "cbb079b2-8cfd-405e-bf7f-5ad6eb0c1184",
+    "full_name": "امیرعلی کریمی",
+    "gender": "male",
+    "birth_date": "1990-07-16",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A70",
+      "code": "SM-A705F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "11958143-a3ea-4ba2-ad9b-38052e708b91",
+    "full_name": "نازنین کریمی",
+    "gender": "female",
+    "birth_date": "1975-12-04",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F7",
+      "code": "",
+      "width": 1220,
+      "height": 2772,
+      "density": 460
+    }
+  },
+  {
+    "id": "6f456bec-cd31-470e-86a9-5ffa42149a69",
+    "full_name": "ترانه ایزدی",
+    "gender": "female",
+    "birth_date": "1986-02-16",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 10S",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "2e686d7e-8614-48b3-9ad6-c061d325eca6",
+    "full_name": "حمید خلیلی",
+    "gender": "male",
+    "birth_date": "1978-05-27",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 13 Pro",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "f3e25f12-4f18-43a7-8467-db94d094b5e2",
+    "full_name": "ستایش حسینی",
+    "gender": "female",
+    "birth_date": "1999-12-02",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S20+",
+      "code": "SM-G985F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "51773467-b279-452b-966f-46d1984df6fc",
+    "full_name": "لیلا صادقی",
+    "gender": "female",
+    "birth_date": "2002-03-15",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S10",
+      "code": "SM-G973F",
+      "width": 1080,
+      "height": 2280,
+      "density": 420
+    }
+  },
+  {
+    "id": "91c41ceb-530e-4192-9598-070573f0994d",
+    "full_name": "بابک شریفی",
+    "gender": "male",
+    "birth_date": "2004-01-08",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A10",
+      "code": "SM-A105F",
+      "width": 720,
+      "height": 1520,
+      "density": 280
+    }
+  },
+  {
+    "id": "b5828d47-dd19-470d-85ec-7d959a6aa668",
+    "full_name": "پگاه احمدی",
+    "gender": "female",
+    "birth_date": "1990-12-24",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A14",
+      "code": "SM-A145F",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "f3d8848a-dd61-4171-aa1b-c8a94cceeb0d",
+    "full_name": "ترانه دهقان",
+    "gender": "female",
+    "birth_date": "1977-06-14",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X5 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "ef659464-5dfb-4a8a-b56f-b0760cbae89f",
+    "full_name": "فاطمه عباسی",
+    "gender": "female",
+    "birth_date": "1984-10-16",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A50",
+      "code": "SM-A505F",
+      "width": 1080,
+      "height": 2340,
+      "density": 420
+    }
+  },
+  {
+    "id": "bc2cc533-dfd7-4fe8-96db-a2c5ffb5a97d",
+    "full_name": "نرگس غفاری",
+    "gender": "female",
+    "birth_date": "2002-06-23",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 13",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "fc2fc72f-ee42-4e47-a3bb-2b8f4479ccc5",
+    "full_name": "مریم هاشمی",
+    "gender": "female",
+    "birth_date": "1994-10-10",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "317d9a8c-1a61-46b0-a2f4-c4c907f2264c",
+    "full_name": "پرستو بهرامی",
+    "gender": "female",
+    "birth_date": "1981-10-05",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi K40",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "17c3eb93-4191-4453-9716-359531c5c36d",
+    "full_name": "روژین موسوی",
+    "gender": "female",
+    "birth_date": "1991-02-14",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip3 5G",
+      "code": "SM-F711B",
+      "width": 1080,
+      "height": 2640,
+      "density": 420
+    }
+  },
+  {
+    "id": "a58f7fd5-9686-4512-805a-533263edadaf",
+    "full_name": "ترانه کیانی",
+    "gender": "female",
+    "birth_date": "1979-12-28",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M23 5G",
+      "code": "SM-M236B",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "fe224cfc-9f8a-4c76-a2a2-ee319861cfc2",
+    "full_name": "کیمیا رحیمی",
+    "gender": "female",
+    "birth_date": "1983-06-02",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A16",
+      "code": "SM-A165F",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "ca3702b2-e3b0-41de-a481-5ea7744be5da",
+    "full_name": "ترانه رضایی",
+    "gender": "female",
+    "birth_date": "1999-11-30",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13 Lite",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "c1a0dbac-4a84-4014-9164-874fed0c2230",
+    "full_name": "فرهاد فرهادی",
+    "gender": "male",
+    "birth_date": "1980-07-17",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A34 5G",
+      "code": "SM-A346B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "93682835-ad15-4982-978a-c0225b9f80bc",
+    "full_name": "سمیرا محمدی",
+    "gender": "female",
+    "birth_date": "2003-02-01",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M32",
+      "code": "SM-M325F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "78f00042-0a1d-481d-9930-a903a4965c27",
+    "full_name": "نیلوفر منصوری",
+    "gender": "female",
+    "birth_date": "1998-07-17",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A05s",
+      "code": "SM-A057F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "1f0ac651-024a-49f7-af5a-1200f480a9a2",
+    "full_name": "سینا شریفی",
+    "gender": "male",
+    "birth_date": "1980-05-24",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M15 5G",
+      "code": "SM-M156B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "6e48cbe3-c03d-48ef-8ec8-b0762deaa92e",
+    "full_name": "احسان فتحی",
+    "gender": "male",
+    "birth_date": "1990-10-01",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14 Ultra",
+      "code": "",
+      "width": 1080,
+      "height": 2670,
+      "density": 480
+    }
+  },
+  {
+    "id": "92a67093-98c6-4eec-bd0b-6d4a8b29c433",
+    "full_name": "باران رستمی",
+    "gender": "female",
+    "birth_date": "1999-12-13",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 8 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "ee39f48a-39ba-4540-8613-e610b8c742b5",
+    "full_name": "ستایش کاشانی",
+    "gender": "female",
+    "birth_date": "1989-03-27",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold3 5G",
+      "code": "SM-F926B",
+      "width": 1768,
+      "height": 2208,
+      "density": 420
+    }
+  },
+  {
+    "id": "c2c546d1-113b-43b3-8f37-c8e6b2036a1e",
+    "full_name": "دنیا زارعی",
+    "gender": "female",
+    "birth_date": "1995-12-05",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A53 5G",
+      "code": "SM-A536B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "514d1d86-e9fa-4ac9-93be-3fffcf55cd61",
+    "full_name": "پرستو پورمحمدی",
+    "gender": "female",
+    "birth_date": "1994-05-10",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO M5",
+      "code": "",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "c02928d8-848d-43a7-bbe1-cd9275b5c0d1",
+    "full_name": "مسعود بهرامی",
+    "gender": "male",
+    "birth_date": "2005-03-16",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO M6 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2460,
+      "density": 400
+    }
+  },
+  {
+    "id": "8f00302d-c154-480d-a764-354c5ec8dfb1",
+    "full_name": "صادق هاشمی",
+    "gender": "male",
+    "birth_date": "1986-12-05",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S23+",
+      "code": "SM-S916B",
+      "width": 1080,
+      "height": 2340,
+      "density": 390
+    }
+  },
+  {
+    "id": "086acb0a-73f6-4eb3-9f95-03d009ee2fb7",
+    "full_name": "کامران علیزاده",
+    "gender": "male",
+    "birth_date": "2001-08-30",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F5",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "2f8e4530-0148-4345-9487-020b156848b5",
+    "full_name": "رضا فرهادی",
+    "gender": "male",
+    "birth_date": "1998-07-24",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 9T",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "d07069f2-2da4-4fd1-99fa-6405e889f289",
+    "full_name": "محمد فرهادی",
+    "gender": "male",
+    "birth_date": "1982-06-23",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "street-food"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "code": "SM-S921B",
+      "width": 1080,
+      "height": 2340,
+      "density": 420
+    }
+  },
+  {
+    "id": "b8e51961-9a82-462c-bfb6-b90ec96827ba",
+    "full_name": "رضا کریمی",
+    "gender": "male",
+    "birth_date": "1981-03-15",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A55 5G",
+      "code": "SM-A556B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "3257444b-30b5-4455-a58e-7e8ee09b2a16",
+    "full_name": "محسن عزیزی",
+    "gender": "male",
+    "birth_date": "2002-10-07",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A42 5G",
+      "code": "SM-A426B",
+      "width": 720,
+      "height": 1560,
+      "density": 280
+    }
+  },
+  {
+    "id": "d2e03450-7886-4d77-a711-7c5baa4a2f89",
+    "full_name": "سارا هاشمی",
+    "gender": "female",
+    "birth_date": "1996-10-30",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F6",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "d6b673bf-c94c-4e85-aa37-2c377f9354a5",
+    "full_name": "مینا یوسفی",
+    "gender": "female",
+    "birth_date": "1999-06-11",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 14 Pro",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "e4e7dc9a-7487-43d0-9e60-7c394427aa3d",
+    "full_name": "پیمان سعیدی",
+    "gender": "male",
+    "birth_date": "1995-10-22",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S22 Ultra",
+      "code": "SM-S908B",
+      "width": 1080,
+      "height": 2316,
+      "density": 450
+    }
+  },
+  {
+    "id": "22d33a28-4b49-4c63-bf3f-c9bf06ea2fdf",
+    "full_name": "شاهین یوسفی",
+    "gender": "male",
+    "birth_date": "1985-01-21",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip6",
+      "code": "SM-F741B",
+      "width": 1080,
+      "height": 2640,
+      "density": 420
+    }
+  },
+  {
+    "id": "968434dd-855a-4403-bc59-98138adcd0e0",
+    "full_name": "پریسا ایزدی",
+    "gender": "female",
+    "birth_date": "1985-01-12",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 13C",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "62546623-2d93-40e3-9db2-6dae57c9906a",
+    "full_name": "فاطمه فرهادی",
+    "gender": "female",
+    "birth_date": "1980-06-24",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 9",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 440
+    }
+  },
+  {
+    "id": "18041c88-2cc3-4538-9bf4-4e4ea0f1fdf0",
+    "full_name": "باران نعمتی",
+    "gender": "female",
+    "birth_date": "1983-09-24",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 10 5G",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "653af492-c6c8-4f16-8bad-d9bd7d9fb37d",
+    "full_name": "سجاد عباسی",
+    "gender": "male",
+    "birth_date": "1999-05-22",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "cda984e9-fb1a-45f3-b408-ebb2bb04a51f",
+    "full_name": "مینا حسینی",
+    "gender": "female",
+    "birth_date": "1977-12-12",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "code": "SM-S918B",
+      "width": 1080,
+      "height": 2316,
+      "density": 450
+    }
+  },
+  {
+    "id": "630c9a7f-1bba-4726-b7bc-a62340f313bd",
+    "full_name": "سعید کاظمی",
+    "gender": "male",
+    "birth_date": "1985-07-24",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 11T Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "5abfb8b9-1bd7-4510-a80f-ca930072d757",
+    "full_name": "رضا رحیمی",
+    "gender": "male",
+    "birth_date": "2003-02-23",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X6 Pro",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "bcc57073-6717-4277-8254-8f20fdb73621",
+    "full_name": "ایمان صادقی",
+    "gender": "male",
+    "birth_date": "2000-06-14",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 11 Pro+ 5G",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "6e325744-727f-4a0e-819d-db3b23ed2232",
+    "full_name": "ایمان عزیزی",
+    "gender": "male",
+    "birth_date": "1975-07-15",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S20",
+      "code": "SM-G980F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "67670efb-71d0-42cc-a1f6-5483bb617485",
+    "full_name": "نگار منصوری",
+    "gender": "female",
+    "birth_date": "2006-08-21",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12 Lite",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "572d18ba-5c8c-47b6-a967-09160d2acb88",
+    "full_name": "مریم مرادی",
+    "gender": "female",
+    "birth_date": "1995-12-13",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M12",
+      "code": "SM-M127F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "4e1e9051-990c-42e9-9429-21bc6646e6b9",
+    "full_name": "فرهاد پورمحمدی",
+    "gender": "male",
+    "birth_date": "1995-11-20",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A73 5G",
+      "code": "SM-A736B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "fd5e0d69-6394-4a5e-abbe-bbb8d39118a7",
+    "full_name": "مجتبی رشیدی",
+    "gender": "male",
+    "birth_date": "1983-01-04",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F4",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "3fb7e407-e3c7-43ab-b239-ffeba9528364",
+    "full_name": "سینا سلطانی",
+    "gender": "male",
+    "birth_date": "1992-06-08",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 10",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "993892c8-8483-4032-9198-4aa0c745b410",
+    "full_name": "پریسا نوری",
+    "gender": "female",
+    "birth_date": "1976-07-09",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M33 5G",
+      "code": "SM-M336B",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "f1383c9a-0452-4b23-be44-f3c4da51f7bb",
+    "full_name": "آیدا ابراهیمی",
+    "gender": "female",
+    "birth_date": "1976-01-02",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi K60",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "778d908c-d8fb-403a-900d-05c537a0ec57",
+    "full_name": "ماهان بهرامی",
+    "gender": "male",
+    "birth_date": "1981-06-30",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi A3",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "4959b514-15ad-4bb2-a885-51db989e08e5",
+    "full_name": "یاسمن رستمی",
+    "gender": "female",
+    "birth_date": "1992-04-07",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A06",
+      "code": "SM-A065F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "9352174f-9774-468f-abb4-cc678822f62f",
+    "full_name": "آریا عباسی",
+    "gender": "male",
+    "birth_date": "1988-01-02",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M13",
+      "code": "SM-M135F",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "e4c4a6e6-0709-4452-aa30-75b45f152e63",
+    "full_name": "بهار اکبری",
+    "gender": "female",
+    "birth_date": "1982-06-18",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F6 Pro",
+      "code": "",
+      "width": 1440,
+      "height": 3200,
+      "density": 560
+    }
+  },
+  {
+    "id": "3797debf-6779-42f8-b28a-59ae7cce7db0",
+    "full_name": "هومن خلیلی",
+    "gender": "male",
+    "birth_date": "1981-09-14",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi K50",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "1d80af77-52cd-4024-857f-2facb657ab6a",
+    "full_name": "مهدی طاهری",
+    "gender": "male",
+    "birth_date": "1991-10-24",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X3 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "93560ec5-1d5d-4930-8ff0-e2d3120471f8",
+    "full_name": "باران حسینی",
+    "gender": "female",
+    "birth_date": "1986-07-26",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi A2",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "a1d27bc0-9e45-48fd-bf51-3248ab53bb4e",
+    "full_name": "ندا یوسفی",
+    "gender": "female",
+    "birth_date": "1988-11-04",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 9S",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "a55020c0-61e7-45f5-a482-8e07372a9f98",
+    "full_name": "مهدی کیانی",
+    "gender": "male",
+    "birth_date": "2003-10-06",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A03",
+      "code": "SM-A035F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  },
+  {
+    "id": "02f5cdd9-8220-4bb4-b802-b38ae69f2226",
+    "full_name": "ژاله نجفی",
+    "gender": "female",
+    "birth_date": "1979-04-24",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 14C",
+      "code": "",
+      "width": 720,
+      "height": 1640,
+      "density": 270
+    }
+  },
+  {
+    "id": "5c969c8d-cabe-4d9a-beac-76425f08a831",
+    "full_name": "باران موسوی",
+    "gender": "female",
+    "birth_date": "1998-05-12",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12T Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "9caf1b98-775a-494a-9311-07493f03a4ad",
+    "full_name": "یاسین سعیدی",
+    "gender": "male",
+    "birth_date": "2006-06-08",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S25+",
+      "code": "SM-S936B",
+      "width": 1080,
+      "height": 2340,
+      "density": 390
+    }
+  },
+  {
+    "id": "40bb7be9-a6b9-4657-bcbc-8341a6b90278",
+    "full_name": "روژین رحیمی",
+    "gender": "female",
+    "birth_date": "2005-03-20",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13T Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "44b37fbf-d5e5-41d8-8003-14902f7bf991",
+    "full_name": "پگاه امینی",
+    "gender": "female",
+    "birth_date": "1994-08-29",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 9C",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "f645c630-9643-4668-932c-bd93925184c9",
+    "full_name": "نازنین ابراهیمی",
+    "gender": "female",
+    "birth_date": "1989-11-24",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 10T Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "f6fd06d8-5c04-40a1-9f41-5659bf802e67",
+    "full_name": "مهسا مهدوی",
+    "gender": "female",
+    "birth_date": "2001-08-22",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "technology",
+        "keyword": "mobile"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 11",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "84c6d6a6-e116-49c5-8dd7-8343c6fa9381",
+    "full_name": "پرستو رحیمی",
+    "gender": "female",
+    "birth_date": "2004-10-23",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S20 FE",
+      "code": "SM-G780F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "911922a7-124e-4f37-8358-dbfd238eff38",
+    "full_name": "نگار مهدوی",
+    "gender": "female",
+    "birth_date": "1995-04-23",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy F13",
+      "code": "SM-E135F",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "cc73b101-ff15-4556-ba09-571081b5c259",
+    "full_name": "فرزاد اکبری",
+    "gender": "male",
+    "birth_date": "1981-03-07",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A13",
+      "code": "SM-A135F",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "507931f5-47d0-4607-a9ea-05c2df483036",
+    "full_name": "لیلا باقری",
+    "gender": "female",
+    "birth_date": "1996-04-22",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 9A",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "73f8a294-83ae-4bff-a287-40b47fb9a019",
+    "full_name": "سعید عباسی",
+    "gender": "male",
+    "birth_date": "1989-05-02",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X6",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "5ece4144-4538-4a15-8181-3284f802740c",
+    "full_name": "میلاد شریفی",
+    "gender": "male",
+    "birth_date": "1996-07-22",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M35 5G",
+      "code": "SM-M356B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "dd52a3d5-dfe1-4019-8078-3b0a45458e05",
+    "full_name": "صادق مهدوی",
+    "gender": "male",
+    "birth_date": "1996-06-21",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "street-food"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 10 Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "e1925933-17da-4b4b-9391-e4325637971e",
+    "full_name": "ایمان کاظمی",
+    "gender": "male",
+    "birth_date": "1976-10-10",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO M3",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "650a632a-61db-47c6-896a-6a58f14b396e",
+    "full_name": "وحید جعفری",
+    "gender": "male",
+    "birth_date": "2003-08-05",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "code": "SM-S931B",
+      "width": 1080,
+      "height": 2340,
+      "density": 420
+    }
+  },
+  {
+    "id": "ae6a4e5a-ad9e-4de9-926c-3fd11400d496",
+    "full_name": "سینا موسوی",
+    "gender": "male",
+    "birth_date": "1981-02-10",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold4",
+      "code": "SM-F936B",
+      "width": 1812,
+      "height": 2176,
+      "density": 420
+    }
+  },
+  {
+    "id": "0c6982d5-1312-4abc-8f38-1e4b78ef5c1a",
+    "full_name": "شیدا شریفی",
+    "gender": "female",
+    "birth_date": "2002-12-30",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S24+",
+      "code": "SM-S926B",
+      "width": 1080,
+      "height": 2340,
+      "density": 390
+    }
+  },
+  {
+    "id": "d83dbc18-fa7c-45b6-8484-1e8d0d0e889c",
+    "full_name": "ریحانه دهقان",
+    "gender": "female",
+    "birth_date": "1992-11-06",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO C40",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "efc37df7-85c7-472c-8949-77748586ab40",
+    "full_name": "فرزاد موسوی",
+    "gender": "male",
+    "birth_date": "1988-12-31",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 11 Ultra",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "5ea25b17-70f1-4cab-8f59-b7d924921cbd",
+    "full_name": "حمید حیدری",
+    "gender": "male",
+    "birth_date": "1997-07-18",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mi 9T",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 440
+    }
+  },
+  {
+    "id": "2a747261-dab8-48fc-9bd5-b9d8bc5e25f4",
+    "full_name": "الناز سلطانی",
+    "gender": "female",
+    "birth_date": "1988-12-19",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "smart-home"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold6",
+      "code": "SM-F956B",
+      "width": 1856,
+      "height": 2160,
+      "density": 420
+    }
+  },
+  {
+    "id": "7e7bd57b-50df-4fb5-81d6-24df82b172f5",
+    "full_name": "کاوه حسینی",
+    "gender": "male",
+    "birth_date": "1983-09-10",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A72",
+      "code": "SM-A725F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "09242392-7442-43f6-bc8e-b251b0ec533e",
+    "full_name": "سارا نجفی",
+    "gender": "female",
+    "birth_date": "1980-02-04",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12T",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "f9139eba-4b79-469a-be5b-712f28af9bea",
+    "full_name": "فرزاد رشیدی",
+    "gender": "male",
+    "birth_date": "1985-02-23",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A36 5G",
+      "code": "SM-A366B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "ae06ca2c-af89-41e3-868b-46fc16cf9ac2",
+    "full_name": "ایمان تقوی",
+    "gender": "male",
+    "birth_date": "2006-01-17",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy F23 5G",
+      "code": "SM-E236B",
+      "width": 1080,
+      "height": 2408,
+      "density": 400
+    }
+  },
+  {
+    "id": "2775b0b8-ce2e-4a47-b777-7ecda937964a",
+    "full_name": "آرش سلطانی",
+    "gender": "male",
+    "birth_date": "1979-08-06",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO F5 Pro",
+      "code": "",
+      "width": 1440,
+      "height": 3200,
+      "density": 560
+    }
+  },
+  {
+    "id": "394a47e0-187d-4150-9a53-610b09839e20",
+    "full_name": "زهرا خلیلی",
+    "gender": "female",
+    "birth_date": "2000-03-19",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "furniture"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S10+",
+      "code": "SM-G975F",
+      "width": 1080,
+      "height": 2280,
+      "density": 420
+    }
+  },
+  {
+    "id": "e198a912-60d9-444b-9878-1c19650f9d58",
+    "full_name": "فرزاد سلطانی",
+    "gender": "male",
+    "birth_date": "1997-05-18",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "movies"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Mix Fold 3",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "0ffe14f5-b414-4d2a-ae96-e957b52843ec",
+    "full_name": "روژین فرهادی",
+    "gender": "female",
+    "birth_date": "1987-01-11",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "sports",
+        "keyword": "running"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Note10",
+      "code": "SM-N970F",
+      "width": 1080,
+      "height": 2280,
+      "density": 420
+    }
+  },
+  {
+    "id": "75808b85-bece-444c-8445-cd9e558c7f19",
+    "full_name": "ایمان هاشمی",
+    "gender": "male",
+    "birth_date": "1983-07-30",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "media",
+        "keyword": "tv-series"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy M34 5G",
+      "code": "SM-M346B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "63a079e8-ab41-4c45-b44b-5dd26c0c1c67",
+    "full_name": "نرگس سلطانی",
+    "gender": "female",
+    "birth_date": "1987-08-28",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Note20 Ultra",
+      "code": "SM-N985F",
+      "width": 1080,
+      "height": 2400,
+      "density": 420
+    }
+  },
+  {
+    "id": "8101b22d-aac6-4660-aa43-b9b91a6db53f",
+    "full_name": "ترانه نوری",
+    "gender": "female",
+    "birth_date": "1977-05-06",
+    "age_group": "45-54",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "code": "SM-S928B",
+      "width": 1080,
+      "height": 2340,
+      "density": 450
+    }
+  },
+  {
+    "id": "c38c5dd4-e2d0-441c-afe6-694ccca6151a",
+    "full_name": "زهرا رشیدی",
+    "gender": "female",
+    "birth_date": "1997-07-09",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "wellness"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X3 NFC",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "0f23c2c6-23b5-4dc2-95ca-d2cff1efbbf9",
+    "full_name": "پریسا خلیلی",
+    "gender": "female",
+    "birth_date": "1990-09-10",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "flights"
+      },
+      {
+        "category": "travel",
+        "keyword": "tours"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy S10e",
+      "code": "SM-G970F",
+      "width": 1080,
+      "height": 2280,
+      "density": 438
+    }
+  },
+  {
+    "id": "7b3654e9-9c62-4ec2-ad46-c628e6ab768b",
+    "full_name": "شاهین امینی",
+    "gender": "male",
+    "birth_date": "1983-04-30",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "sports",
+        "keyword": "volleyball"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A56 5G",
+      "code": "SM-A566B",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "35fc67f5-98da-4e0f-976b-c4b69e475f8a",
+    "full_name": "شاهین سعیدی",
+    "gender": "male",
+    "birth_date": "2004-06-15",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "cooking"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14T Pro",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "0b836664-02af-4f69-9fd0-10e4a44c8267",
+    "full_name": "ژاله تقوی",
+    "gender": "female",
+    "birth_date": "1995-12-31",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "media",
+        "keyword": "music"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 13 Pro+",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "092a52ef-f840-417f-9bc8-4abef139c5af",
+    "full_name": "رها صادقی",
+    "gender": "female",
+    "birth_date": "1999-09-22",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "technology",
+        "keyword": "gadgets"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi 13",
+      "code": "",
+      "width": 1080,
+      "height": 2460,
+      "density": 400
+    }
+  },
+  {
+    "id": "7a5f6d24-0bfa-454d-ac7a-56be91b0ea5c",
+    "full_name": "آزاده ملکی",
+    "gender": "female",
+    "birth_date": "1997-03-23",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 11",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "caa5a9ef-8733-4bfa-8c29-4fc3789cd1b7",
+    "full_name": "هانیه دهقان",
+    "gender": "female",
+    "birth_date": "1993-12-21",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 12 Pro+",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "f6bcf70e-2273-4398-a911-8537f492fab7",
+    "full_name": "آیدا کریمی",
+    "gender": "female",
+    "birth_date": "1985-07-16",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "car-care"
+      },
+      {
+        "category": "auto",
+        "keyword": "cars"
+      },
+      {
+        "category": "auto",
+        "keyword": "motorcycles"
+      },
+      {
+        "category": "home",
+        "keyword": "decor"
+      },
+      {
+        "category": "home",
+        "keyword": "repair"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13T",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 440
+    }
+  },
+  {
+    "id": "ba7b17b7-8158-47f4-a3e9-d8798d5c7f0b",
+    "full_name": "شیدا طاهری",
+    "gender": "female",
+    "birth_date": "2000-06-05",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 11S",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "53cf06cd-c045-4889-bb67-99a8f976f950",
+    "full_name": "لیلا سلطانی",
+    "gender": "female",
+    "birth_date": "1986-10-28",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "banking"
+      },
+      {
+        "category": "finance",
+        "keyword": "crypto"
+      },
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "health",
+        "keyword": "nutrition"
+      },
+      {
+        "category": "health",
+        "keyword": "yoga"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X4 Pro 5G",
+      "code": "",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "cffa01b6-16c4-4c79-8dc9-5e54352ab72a",
+    "full_name": "علیرضا اسدی",
+    "gender": "male",
+    "birth_date": "1993-12-17",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "health",
+        "keyword": "yoga"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 14 Pro+",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "d0b8586d-533c-474b-aa64-0b813c5fa971",
+    "full_name": "ریحانه کریمی",
+    "gender": "female",
+    "birth_date": "1993-03-09",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "food",
+        "keyword": "street-food"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      },
+      {
+        "category": "media",
+        "keyword": "movies"
+      },
+      {
+        "category": "media",
+        "keyword": "podcasts"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A52",
+      "code": "SM-A525F",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "7db2ed9b-9c63-4b85-b39d-6e42de11646e",
+    "full_name": "ایمان فتحی",
+    "gender": "male",
+    "birth_date": "1998-01-08",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "coffee"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy Note10+",
+      "code": "SM-N975F",
+      "width": 1080,
+      "height": 2280,
+      "density": 420
+    }
+  },
+  {
+    "id": "0817548d-222d-46da-b317-f3ecf972b53b",
+    "full_name": "کیمیا اسدی",
+    "gender": "female",
+    "birth_date": "1988-10-12",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "fashion",
+        "keyword": "accessories"
+      },
+      {
+        "category": "fashion",
+        "keyword": "clothing"
+      },
+      {
+        "category": "fashion",
+        "keyword": "shoes"
+      },
+      {
+        "category": "sports",
+        "keyword": "football"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "POCO X7 Pro",
+      "code": "",
+      "width": 1220,
+      "height": 2712,
+      "density": 440
+    }
+  },
+  {
+    "id": "e166f920-28e9-4a2f-adb4-bffac7df9d6e",
+    "full_name": "حسین رستمی",
+    "gender": "male",
+    "birth_date": "1991-10-23",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "sports",
+        "keyword": "fitness"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi Note 8",
+      "code": "",
+      "width": 1080,
+      "height": 2340,
+      "density": 400
+    }
+  },
+  {
+    "id": "4fecd06a-c35a-44aa-8766-a7a64344b766",
+    "full_name": "شیدا حسینی",
+    "gender": "female",
+    "birth_date": "2005-11-28",
+    "age_group": "18-24",
+    "interests": [
+      {
+        "category": "food",
+        "keyword": "baking"
+      },
+      {
+        "category": "food",
+        "keyword": "restaurants"
+      },
+      {
+        "category": "home",
+        "keyword": "appliances"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Xiaomi",
+      "model": "Redmi A1",
+      "code": "",
+      "width": 720,
+      "height": 1600,
+      "density": 270
+    }
+  },
+  {
+    "id": "a06abcfa-f33e-46ab-aedc-23b91523b4d6",
+    "full_name": "کامران اسدی",
+    "gender": "male",
+    "birth_date": "1992-11-12",
+    "age_group": "25-34",
+    "interests": [
+      {
+        "category": "auto",
+        "keyword": "cars"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy F54 5G",
+      "code": "SM-E546B",
+      "width": 1080,
+      "height": 2400,
+      "density": 400
+    }
+  },
+  {
+    "id": "20c82022-1060-4cbc-aac0-afa272298014",
+    "full_name": "ژاله منصوری",
+    "gender": "female",
+    "birth_date": "1985-07-01",
+    "age_group": "35-44",
+    "interests": [
+      {
+        "category": "finance",
+        "keyword": "real-estate"
+      },
+      {
+        "category": "finance",
+        "keyword": "stocks"
+      },
+      {
+        "category": "technology",
+        "keyword": "ai"
+      },
+      {
+        "category": "technology",
+        "keyword": "gaming"
+      },
+      {
+        "category": "technology",
+        "keyword": "programming"
+      },
+      {
+        "category": "travel",
+        "keyword": "camping"
+      },
+      {
+        "category": "travel",
+        "keyword": "hotels"
+      }
+    ],
+    "locale": "fa_IR",
+    "timezone": "Asia/Tehran",
+    "device": {
+      "brand": "Samsung",
+      "model": "Galaxy A04",
+      "code": "SM-A045F",
+      "width": 720,
+      "height": 1600,
+      "density": 280
+    }
+  }
+]

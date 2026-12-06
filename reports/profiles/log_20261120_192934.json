@@ -1,0 +1,69 @@
+{
+  "url": null,
+  "results": [
+    {
+      "index": 0,
+      "id": "3eb13b90-4668-4257-bdd6-40fb06671ad1",
+      "device": "emulator-5554",
+      "locale": "tr_TR",
+      "timezone": "Europe/Istanbul",
+      "google": [
+        {
+          "term": "خرید بلیط هواپیما",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_خرید_بلیط_هواپیما.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 505,
+                "scrolled": true,
+                "content_changed": true,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_scroll01.png"
+              },
+              {
+                "step": 2,
+                "nodes": 505,
+                "scrolled": true,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_scroll02.png"
+              }
+            ],
+            "new_content_steps": 1,
+            "reached_end": false
+          },
+          "ads": [
+            {
+              "pos": "top",
+              "title": "خرید بلیط هواپیما از فلای تودی - فلای تودی، سفر در کلاس جهانی",
+              "link": "https://www.flytodayir.com/",
+              "label": "top-ad"
+            },
+            {
+              "pos": "top",
+              "title": "مِستر بلیط، مرجع خرید بلیط - خرید سریع و آسان بلیط هواپیما",
+              "link": "https://mrbilit.com/",
+              "label": "top-ad"
+            },
+            {
+              "pos": "top",
+              "title": "خرید بلیط هواپیما - فلای تودی، سفر در کلاس جهانی",
+              "link": "https://www.flytodayir.com/",
+              "label": "top-ad"
+            },
+            {
+              "pos": "top",
+              "title": "خرید بلیط هواپیما ارزان",
+              "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiB58OSpJeYAxU-kVAGHS3JE5UYACICCAIQCxoCZGc&co=1&ase=2&gclid=EAIaIQobChMIgefDkqSXmAMVPpFQBh0tyROVEAMYAiAHEgIht_D_BwE&ci",
+              "label": "top-ad"
+            }
+          ],
+          "organic_count": 23,
+          "url": "https://www.google.com/search?q=%D8%AE%D8%B1%DB%8C%D8%AF+%D8%A8%D9%84%DB%8C%D8%B7+%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7&hl=fa"
+        }
+      ]
+    }
+  ]
+}

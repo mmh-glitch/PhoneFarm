@@ -1,0 +1,154 @@
+{
+  "url": null,
+  "results": [
+    {
+      "index": 0,
+      "id": "3eb13b90-4668-4257-bdd6-40fb06671ad1",
+      "device": "emulator-5554",
+      "locale": "tr_TR",
+      "timezone": "Europe/Istanbul",
+      "google": [
+        {
+          "term": "تعمير يخچال در محل",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_تعمير_يخچال_در_محل.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 451,
+                "scrolled": false,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_scroll01.png"
+              }
+            ],
+            "new_content_steps": 0,
+            "reached_end": true
+          },
+          "ads": [],
+          "organic_count": 23,
+          "url": "https://www.google.com/search?q=%D8%AA%D8%B9%D9%85%DB%8C%D8%B1+%DB%8C%D8%AE%DA%86%D8%A7%D9%84+%D8%AF%D8%B1+%D9%85%D8%AD%D9%84&hl=fa"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "a65ed389-b74d-4fb1-b2e7-06298fadc1a6",
+      "device": "emulator-5554",
+      "locale": "ja_JP",
+      "timezone": "Asia/Tokyo",
+      "google": [
+        {
+          "term": "تعمير يخچال در محل",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_تعمير_يخچال_در_محل.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 451,
+                "scrolled": true,
+                "content_changed": true,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_scroll01.png"
+              },
+              {
+                "step": 2,
+                "nodes": 451,
+                "scrolled": true,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_scroll02.png"
+              },
+              {
+                "step": 3,
+                "nodes": 451,
+                "scrolled": true,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_scroll03.png"
+              },
+              {
+                "step": 4,
+                "nodes": 451,
+                "scrolled": false,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_scroll04.png"
+              }
+            ],
+            "new_content_steps": 1,
+            "reached_end": true
+          },
+          "ads": [],
+          "organic_count": 23,
+          "url": "https://www.google.com/search?q=%D8%AA%D8%B9%D9%85%DB%8C%D8%B1+%DB%8C%D8%AE%DA%86%D8%A7%D9%84+%D8%AF%D8%B1+%D9%85%D8%AD%D9%84&hl=fa"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "a0ee89ae-d453-4d32-8b0d-bb418d5288f1",
+      "device": "emulator-5554",
+      "locale": "pt_BR",
+      "timezone": "America/Manaus",
+      "google": [
+        {
+          "term": "تعمير يخچال در محل",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_تعمير_يخچال_در_محل.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 614,
+                "scrolled": true,
+                "content_changed": true,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_scroll01.png"
+              },
+              {
+                "step": 2,
+                "nodes": 614,
+                "scrolled": true,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_scroll02.png"
+              },
+              {
+                "step": 3,
+                "nodes": 614,
+                "scrolled": true,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_scroll03.png"
+              },
+              {
+                "step": 4,
+                "nodes": 615,
+                "scrolled": true,
+                "content_changed": true,
+                "lazy_loaded": true,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_scroll04.png"
+              },
+              {
+                "step": 5,
+                "nodes": 615,
+                "scrolled": false,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_scroll05.png"
+              }
+            ],
+            "new_content_steps": 2,
+            "reached_end": true
+          },
+          "ads": [],
+          "organic_count": 27,
+          "url": "https://www.google.com/search?q=%D8%AA%D8%B9%D9%85%DB%8C%D8%B1+%DB%8C%D8%AE%DA%86%D8%A7%D9%84+%D8%AF%D8%B1+%D9%85%D8%AD%D9%84&hl=fa"
+        }
+      ]
+    }
+  ]
+}

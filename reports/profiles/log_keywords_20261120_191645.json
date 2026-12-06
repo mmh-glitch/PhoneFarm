@@ -1,0 +1,71 @@
+{
+  "url": "https://fa.wikipedia.org/wiki/باتری",
+  "keywords": [
+    "باتری",
+    "شارژر"
+  ],
+  "results": [
+    {
+      "term": "باتری",
+      "found_box": true,
+      "typed": true,
+      "nodes_after": 40,
+      "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_kw00_باتری_search_باتری.png",
+      "method": "cdp",
+      "scroll": {
+        "steps": [
+          {
+            "step": 1,
+            "nodes": 421,
+            "scrolled": true,
+            "content_changed": false,
+            "lazy_loaded": false,
+            "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_kw00_باتری_scroll01.png"
+          },
+          {
+            "step": 2,
+            "nodes": 408,
+            "scrolled": true,
+            "content_changed": true,
+            "lazy_loaded": false,
+            "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_kw00_باتری_scroll02.png"
+          }
+        ],
+        "new_content_steps": 1,
+        "reached_end": false
+      },
+      "device": "emulator-5554"
+    },
+    {
+      "term": "شارژر",
+      "found_box": true,
+      "typed": true,
+      "nodes_after": 40,
+      "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_kw01_شارژر_search_شارژر.png",
+      "method": "cdp",
+      "scroll": {
+        "steps": [
+          {
+            "step": 1,
+            "nodes": 208,
+            "scrolled": true,
+            "content_changed": true,
+            "lazy_loaded": false,
+            "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_kw01_شارژر_scroll01.png"
+          },
+          {
+            "step": 2,
+            "nodes": 208,
+            "scrolled": false,
+            "content_changed": false,
+            "lazy_loaded": false,
+            "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_kw01_شارژر_scroll02.png"
+          }
+        ],
+        "new_content_steps": 1,
+        "reached_end": true
+      },
+      "device": "emulator-5554"
+    }
+  ]
+}

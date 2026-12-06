@@ -1,0 +1,18 @@
+{
+  "url": "https://samsung-sam.com",
+  "keywords": [
+    "نمایندگی سامسونگ"
+  ],
+  "results": [
+    {
+      "term": "نمایندگی سامسونگ",
+      "found_box": false,
+      "typed": false,
+      "nodes_after": 0,
+      "shot": null,
+      "method": "cdp",
+      "error": "browserType.connectOverCDP: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - <ws preparing> retrieving websocket url from http://127.0.0.1:9419\u001b[22m\n",
+      "device": "emulator-5554"
+    }
+  ]
+}

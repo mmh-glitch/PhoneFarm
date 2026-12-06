@@ -1,0 +1,125 @@
+{
+  "url": null,
+  "results": [
+    {
+      "index": 0,
+      "id": "5a789b32-a572-4c6a-98d6-2944d573e7bb",
+      "device": "emulator-5554",
+      "locale": "fa_IR",
+      "timezone": "Asia/Tehran",
+      "phone": {
+        "brand": "Samsung",
+        "model": "Galaxy S25 Ultra",
+        "code": "SM-S938B",
+        "width": 1080,
+        "height": 2340,
+        "density": 450
+      },
+      "ip": null,
+      "google": [
+        {
+          "term": "خرید بلیط هواپیما",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_خرید_بلیط_هواپیما.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 23,
+                "scrolled": false,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_00_k0_google_scroll01.png"
+              }
+            ],
+            "new_content_steps": 0,
+            "reached_end": true
+          },
+          "ads": [],
+          "organic_count": 0,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "6f00e7c4-34fd-42f6-8505-67c2975cef7a",
+      "device": "emulator-5554",
+      "locale": "fa_IR",
+      "timezone": "Asia/Tehran",
+      "phone": {
+        "brand": "Xiaomi",
+        "model": "Redmi Note 9",
+        "code": "",
+        "width": 1080,
+        "height": 2340,
+        "density": 400
+      },
+      "ip": null,
+      "google": [
+        {
+          "term": "خرید بلیط هواپیما",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_خرید_بلیط_هواپیما.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 23,
+                "scrolled": false,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_01_k0_google_scroll01.png"
+              }
+            ],
+            "new_content_steps": 0,
+            "reached_end": true
+          },
+          "ads": [],
+          "organic_count": 0,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "053d82cb-e0b8-4bcb-adba-fed0b600860c",
+      "device": "emulator-5554",
+      "locale": "fa_IR",
+      "timezone": "Asia/Tehran",
+      "phone": {
+        "brand": "Xiaomi",
+        "model": "Xiaomi 11T",
+        "code": "",
+        "width": 1080,
+        "height": 2400,
+        "density": 440
+      },
+      "ip": null,
+      "google": [
+        {
+          "term": "خرید بلیط هواپیما",
+          "engine": "google",
+          "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_خرید_بلیط_هواپیما.png",
+          "scroll": {
+            "steps": [
+              {
+                "step": 1,
+                "nodes": 23,
+                "scrolled": false,
+                "content_changed": false,
+                "lazy_loaded": false,
+                "shot": "C:\\Users\\Webhouse\\Desktop\\PhoneFarm\\reports\\profiles\\emulator-5554_02_k0_google_scroll01.png"
+              }
+            ],
+            "new_content_steps": 0,
+            "reached_end": true
+          },
+          "ads": [],
+          "organic_count": 0,
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
